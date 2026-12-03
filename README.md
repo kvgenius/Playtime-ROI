@@ -65,7 +65,7 @@ it never touches an installed copy's database.
 
 ## Standards
 
-This repo follows [gerp93/KVG_Standards](https://github.com/gerp93/KVG_Standards)
+This repo follows [kvgenius/KVG_Standards](https://github.com/kvgenius/KVG_Standards)
 for theming, release/CI, self-update, licensing, database location, release
 notes, `VERSION_BUMP.md`, logo/branding, and `TODO.md` conventions. See that
 repo's `README.md` and `REPO_SCOPE.md` for the current standards.
