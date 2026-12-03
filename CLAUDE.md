@@ -88,7 +88,7 @@ npm run package     # electron-builder -> release/
   (`needsPricing`); a not-found is retried after 30 days and an error on the
   next sync. Don't re-query ITAD on every sync.
 - `src/renderer/themes.css` is vendored from
-  [VisualAssault](https://github.com/gerp93/VisualAssault)
+  [VisualAssault](https://github.com/kvgenius/VisualAssault)
   `packages/css/themes.css` at a pinned tag (v0.3.0). Re-run
   `scripts/update-visual-assault-css.sh <tag>` to bump it, never hand-edit.
   Colours in `index.css` come only from the theme's `--color-*` variables.
@@ -103,7 +103,7 @@ PR. To force a release with no code change, add a dated line to
 
 ## Standards
 
-This repo follows [gerp93/KVG_Standards](https://github.com/gerp93/KVG_Standards)
+This repo follows [kvgenius/KVG_Standards](https://github.com/kvgenius/KVG_Standards)
 for theming, release/CI, self-update (`electron-updater`), licensing
 (AGPL-3.0), database location, menu (View + Help only), `VERSION_BUMP.md` and
 `TODO.md`. See that repo's `README.md` and `REPO_SCOPE.md`; don't assume this
